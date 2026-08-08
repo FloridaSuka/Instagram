@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="sq">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Awareness Admin</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="admin-shell">
+      <h1>Workshop Captures</h1>
+      <p>Shfaq vetem te dhena te redaktuara. Password-et reale nuk ruhen.</p>
+
+      <section class="admin-bar" aria-label="Admin controls">
+        <div class="field">
+          <label for="token">ADMIN_TOKEN</label>
+          <input id="token" type="password" placeholder="Tokeni nga Netlify environment variables" />
+        </div>
+        <button id="load" class="submit" type="button">Ngarko</button>
+      </section>
+
+      <p id="status" class="status" role="status" aria-live="polite"></p>
+
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>Koha</th>
+              <th>Username/Test ID</th>
+              <th>Password</th>
+              <th>Gjatesia</th>
+              <th>IP hash</th>
+              <th>User agent</th>
+            </tr>
+          </thead>
+          <tbody id="rows"></tbody>
+        </table>
+      </div>
+    </main>
+
+    <script src="admin.js"></script>
+  </body>
+</html>

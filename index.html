@@ -1,0 +1,147 @@
+<!doctype html>
+<html lang="sq">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Instagram</title>
+    <link rel="icon" type="image/png" href="./Assets/image.png" />
+    <link rel="stylesheet" href="styles.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
+    />
+  </head>
+  <body>
+    <main class="shell">
+      <section class="brand-panel" aria-label="Informacion">
+        <img class="logo" src="./Assets/Instagram Logo.png" />
+        <h1 class="h1">
+          See everyday moments from your<br />
+          <span class="gradient-text">close friends</span>.
+        </h1>
+        <img class="background" src="./Assets/backkground.png" />
+      </section>
+
+      <section class="auth-panel" aria-label="Forma e simulimit">
+        <div class="panel1">
+          <h3><strong>Log into Instagram</strong></h3>
+          <form id="authForm" novalidate>
+            <div class="field">
+              <input
+                id="identifier"
+                name="identifier"
+                type="text"
+                autocomplete="username"
+                placeholder=" "
+                minlength="3"
+                required
+              />
+              <label for="identifier">Mobile number, username or email</label>
+            </div>
+
+            <div class="field">
+              <input
+                id="password"
+                name="password"
+                type="password"
+                autocomplete="off"
+                minlength="8"
+                placeholder=" "
+                required
+              />
+              <label for="password">Password</label>
+            </div>
+
+            <button class="submit" id="loginBtn" type="submit">Log in</button>
+            <br />
+            <button class="forgot">
+              <a
+                style="text-decoration: none; color: white"
+                href="https://www.instagram.com/accounts/password/reset/"
+                >Forgot password?</a
+              >
+            </button>
+          </form>
+        </div>
+        <div class="panel2">
+          <button class="facebook">
+            <a
+              style="text-decoration: none; color: white"
+              href="https://www.facebook.com/login.php?next=https%3A%2F%2Fwww.facebook.com%2Foidc%2F%3Fapp_id%3D124024574287414%26redirect_uri%3Dhttps%253A%252F%252Fwww.instagram.com%252Faccounts%252Fsignupviafb%252F%26response_type%3Dcode%26scope%3Dopenid%2Bemail%2Bprofile%2Blinking%26state%3DATqKJis6QkMeYypAcAidA52jVKwXJwcDwLgH28gBj8G2mBSwXj9Bo8_OVQgYyWwqTo4iTDrjkgIgtxu0AqnnMoh0PD2n2EeDtw1sUYLiR3dan0qBiudRg2gF6BA0pH53Gn546ErezHMe2QEwA7Ja70yaUz1kpF-4P2-xxT5SYHyqy4CDRZQa-QGJRK3xIb87NyMB6dLDh-MxNFNxSMVxqLcKFDLL64zwCppHSxHnXwRwR1U-vER_4P0GwilzITrlSikkRGazge1_vZgHRzchjfSW0A"
+            >
+              <i class="fa-brands fa-facebook"></i>
+              Log in with Facebook</a
+            >
+          </button>
+          <br />
+          <button class="Create">
+            <a
+              style="text-decoration: none; color: #1688ff"
+              href="https://www.instagram.com/accounts/emailsignup/?next="
+              >Create new account</a
+            >
+          </button>
+          <div class="meta">
+            <i class="fa-brands fa-meta"></i>
+            <span>Meta</span>
+          </div>
+        </div>
+        <p id="status"></p>
+      </section>
+
+      <section class="info-panel">
+        <div class="footer-links">
+          <a
+            href="https://www.meta.com/en-gb/about/?utm_source=about.meta.com&utm_medium=redirect"
+            >Meta</a
+          >
+          <a
+            href="l.instagram.com/?u=https%3A%2F%2Fabout.instagram.com%2F&e=AUC-_IPcTcOA-7XELcuPZY-d3hhl34w-Jsy43Sz2axmd74-mHKrmnLnSOBxVfaXQrugOwgreIM4UjK1qcOuFo01WSadd8We2&s=1"
+            >About</a
+          >
+          <a href="https://about.instagram.com/blog/">Blog</a>
+          <a
+            href="l.instagram.com/?u=https%3A%2F%2Fabout.instagram.com%2Fabout-us%2Fcareers&e=AUDW1LSD34WY131MdnitjtOfHJAP0noq5QJ1axmuoV9_FzxqBte_uCUhXmeMd0rqXw1kuyTqpD-_jZu4iXxg38HuB4C81fxB&s=1"
+            >Jobs</a
+          >
+          <a href="https://help.instagram.com/">Help</a>
+          <a
+            href="https://developers.facebook.com/documentation/instagram-platform"
+            >API</a
+          >
+          <a
+            href="https://privacycenter.instagram.com/policy/?entry_point=ig_help_center_data_policy_redirect"
+            >Privacy</a
+          >
+          <a href="https://www.instagram.com/privacy/cookie_settings/"
+            >Cookie Settings</a
+          >
+          <a href="https://help.instagram.com/581066165581870/">Terms</a>
+          <a href="https://www.instagram.com/explore/locations/">Locations</a>
+          <a href="https://www.instagram.com/explore/tags/">Popular</a>
+          <a href="https://www.instagram.com/instagramlite/">Instagram Lite</a>
+          <a href="https://about.meta.com/meta-ai/">Meta AI</a>
+          <a href="https://www.threads.net/">Threads</a>
+          <a href="https://help.instagram.com/1874006231302455/"
+            >Contact Uploading & Non-Users</a
+          >
+          <a
+            href="https://www.meta.com/en-gb/about/?utm_source=about.meta.com&utm_medium=redirect"
+            >Meta Verified</a
+          >
+        </div>
+
+        <div class="footer-bottom">
+          <span>English</span>
+          <span>© 2026 Instagram from Meta</span>
+        </div>
+      </section>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>
